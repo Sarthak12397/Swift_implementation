@@ -1,0 +1,1 @@
+public record Corridor(string SourceCountry, string DestCountry, string Currency);

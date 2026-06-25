@@ -1,0 +1,6 @@
+@swift_implement_HostAddress = http://localhost:5078
+
+GET {{swift_implement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
